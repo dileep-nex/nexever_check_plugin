@@ -2,7 +2,7 @@ import 'dart:io';
 import 'dart:async';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
-import 'package:nexever_check_plugin/nexever_check_plugin.dart';
+import 'package:nexever_check_plugin/nexever_check_plugin_plus.dart';
 
 void main() {
   runApp(const MyApp());
