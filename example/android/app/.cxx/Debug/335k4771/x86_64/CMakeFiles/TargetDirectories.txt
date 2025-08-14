@@ -1,2 +1,2 @@
-/Users/nexeverpvtltd/StudioProjects/nexever_check_plugin/example/android/app/.cxx/Debug/335k4771/x86_64/CMakeFiles/edit_cache.dir
-/Users/nexeverpvtltd/StudioProjects/nexever_check_plugin/example/android/app/.cxx/Debug/335k4771/x86_64/CMakeFiles/rebuild_cache.dir
+/Users/nexeverpvtltd/StudioProjects/nexever_check_plugin_plus/example/android/app/.cxx/Debug/335k4771/x86_64/CMakeFiles/edit_cache.dir
+/Users/nexeverpvtltd/StudioProjects/nexever_check_plugin_plus/example/android/app/.cxx/Debug/335k4771/x86_64/CMakeFiles/rebuild_cache.dir

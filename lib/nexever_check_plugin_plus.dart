@@ -1,6 +1,6 @@
 import 'package:flutter/services.dart';
 
-class NexeverCheckPlugin {
+class NexeverCheckPluginPlus {
   static const MethodChannel _channel = MethodChannel('com.nexever/debugging');
 
   static Future<bool> get isUsbDebuggingEnabled async {

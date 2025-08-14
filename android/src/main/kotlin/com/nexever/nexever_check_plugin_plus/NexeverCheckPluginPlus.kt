@@ -1,4 +1,4 @@
-package com.nexever.nexever_check_plugin
+package com.nexever.nexever_check_plugin_plus
 
 import android.content.Context
 import android.net.ConnectivityManager
@@ -16,10 +16,10 @@ import java.util.ArrayList
 import java.util.Arrays
 import java.util.Scanner
 import android.os.Debug
-//import com.nexever.nexever_check_plugin.BuildConfig
+//import com.nexever.nexever_check_plugin_plus.BuildConfig
 
 
-class NexeverCheckPlugin : FlutterPlugin, MethodChannel.MethodCallHandler {
+class NexeverCheckPluginPlus : FlutterPlugin, MethodChannel.MethodCallHandler {
     private lateinit var context: Context
     private lateinit var methodChannel: MethodChannel
 

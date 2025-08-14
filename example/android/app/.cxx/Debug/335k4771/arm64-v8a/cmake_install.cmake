@@ -50,5 +50,5 @@ endif()
 
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
-file(WRITE "/Users/nexeverpvtltd/StudioProjects/nexever_check_plugin/example/android/app/.cxx/Debug/335k4771/arm64-v8a/${CMAKE_INSTALL_MANIFEST}"
+file(WRITE "/Users/nexeverpvtltd/StudioProjects/nexever_check_plugin_plus/example/android/app/.cxx/Debug/335k4771/arm64-v8a/${CMAKE_INSTALL_MANIFEST}"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")

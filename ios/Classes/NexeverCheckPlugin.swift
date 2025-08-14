@@ -2,11 +2,11 @@ import Flutter
 import UIKit
 import Network
 
-public class NexeverCheckPlugin: NSObject, FlutterPlugin {
+public class NexeverCheckPluginPlus: NSObject, FlutterPlugin {
 
     public static func register(with registrar: FlutterPluginRegistrar) {
         let channel = FlutterMethodChannel(name: "com.nexever/debugging", binaryMessenger: registrar.messenger())
-        let instance = NexeverCheckPlugin()
+        let instance = NexeverCheckPluginPlus()
         registrar.addMethodCallDelegate(instance, channel: channel)
     }
 

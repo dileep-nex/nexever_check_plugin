@@ -1,8 +1,8 @@
-name: nexever_check_plugin
+name: nexever_check_plugin_plus
 description: "To implement platform-specific functionality like checking USB debugging, VPN status, and device rooting in a Flutter plugin, you need to create a custom Flutter plugin. This involves defining methods in Dart, implementing platform-specific code in Android (Kotlin/Java) and iOS (Swift/Objective-C), and then linking these implementations via a method channel.."
-version: 0.0.7
-homepage: https://github.com/Nexever-Dev/nexever_check_plugin.git
-repository: https://github.com/Nexever-Dev/nexever_check_plugin.git
+version: 0.0.2
+homepage: https://github.com/dileep-nex/nexever_check_plugin_plus.git
+repository: https://github.com/dileep-nex/nexever_check_plugin_plus.git
 
 environment:
   sdk: '>=2.17.0 <4.0.0'
@@ -35,10 +35,10 @@ flutter:
   plugin:
     platforms:
       android:
-        package: com.nexever.nexever_check_plugin
-        pluginClass: NexeverCheckPlugin
+        package: com.nexever.nexever_check_plugin_plus
+        pluginClass: NexeverCheckPluginPlus
       ios:
-        pluginClass: NexeverCheckPlugin
+        pluginClass: NexeverCheckPluginPlus
 
   # To add assets to your plugin package, add an assets section, like this:
   # assets:

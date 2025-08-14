@@ -1,10 +1,10 @@
 ![nexever logo](https://nexever.com/images/logo2.png)
 
-# nexever_check_plugin
+# nexever_check_plugin_plus
 
 ## Overview
 
-`nexever_check_plugin` is a Flutter plugin designed to provide platform-specific functionality for checking USB debugging status, VPN connectivity, and device rooting. This plugin integrates with both Android and iOS platforms to enable these checks through Flutter's method channels.
+`nexever_check_plugin_plus` is a Flutter plugin designed to provide platform-specific functionality for checking USB debugging status, VPN connectivity, and device rooting. This plugin integrates with both Android and iOS platforms to enable these checks through Flutter's method channels.
 
 ## Features
 
@@ -30,5 +30,5 @@ Add the plugin to your `pubspec.yaml` file:
 dependencies:
   flutter:
     sdk: flutter
-  nexever_check_plugin: ^0.0.6
+  nexever_check_plugin_plus: ^0.0.6
 

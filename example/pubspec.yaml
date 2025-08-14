@@ -1,5 +1,5 @@
-name: nexever_check_plugin_example
-description: "Demonstrates how to use the nexever_check_plugin plugin."
+name: nexever_check_plugin_plus_example
+description: "Demonstrates how to use the nexever_check_plugin_plus plugin."
 # The following line prevents the package from being accidentally published to
 # pub.dev using `flutter pub publish`. This is preferred for private packages.
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev
@@ -19,9 +19,9 @@ dependencies:
   flutter:
     sdk: flutter
 
-  nexever_check_plugin:
+  nexever_check_plugin_plus:
     # When depending on this package from a real application you should use:
-    #   nexever_check_plugin: ^x.y.z
+    #   nexever_check_plugin_plus: ^x.y.z
     # See https://dart.dev/tools/pub/dependencies#version-constraints
     # The example app is bundled with the plugin so we use a path dependency on
     # the parent directory to use the current plugin's version.

@@ -37,7 +37,7 @@
 		},
 		{
 			"isGenerated" : true,
-			"path" : "/Users/nexeverpvtltd/StudioProjects/nexever_check_plugin/example/android/app/.cxx/Debug/335k4771/x86/CMakeFiles/3.22.1-g37088a8/CMakeSystem.cmake"
+			"path" : "/Users/nexeverpvtltd/StudioProjects/nexever_check_plugin_plus/example/android/app/.cxx/Debug/335k4771/x86/CMakeFiles/3.22.1-g37088a8/CMakeSystem.cmake"
 		},
 		{
 			"isExternal" : true,
@@ -303,7 +303,7 @@
 		},
 		{
 			"isGenerated" : true,
-			"path" : "/Users/nexeverpvtltd/StudioProjects/nexever_check_plugin/example/android/app/.cxx/Debug/335k4771/x86/CMakeFiles/3.22.1-g37088a8/CMakeCCompiler.cmake"
+			"path" : "/Users/nexeverpvtltd/StudioProjects/nexever_check_plugin_plus/example/android/app/.cxx/Debug/335k4771/x86/CMakeFiles/3.22.1-g37088a8/CMakeCCompiler.cmake"
 		},
 		{
 			"isCMake" : true,
@@ -537,7 +537,7 @@
 		},
 		{
 			"isGenerated" : true,
-			"path" : "/Users/nexeverpvtltd/StudioProjects/nexever_check_plugin/example/android/app/.cxx/Debug/335k4771/x86/CMakeFiles/3.22.1-g37088a8/CMakeCXXCompiler.cmake"
+			"path" : "/Users/nexeverpvtltd/StudioProjects/nexever_check_plugin_plus/example/android/app/.cxx/Debug/335k4771/x86/CMakeFiles/3.22.1-g37088a8/CMakeCXXCompiler.cmake"
 		},
 		{
 			"isCMake" : true,
@@ -688,7 +688,7 @@
 		},
 		{
 			"isGenerated" : true,
-			"path" : "/Users/nexeverpvtltd/StudioProjects/nexever_check_plugin/example/android/app/.cxx/Debug/335k4771/x86/CMakeFiles/3.22.1-g37088a8/CMakeCCompiler.cmake"
+			"path" : "/Users/nexeverpvtltd/StudioProjects/nexever_check_plugin_plus/example/android/app/.cxx/Debug/335k4771/x86/CMakeFiles/3.22.1-g37088a8/CMakeCCompiler.cmake"
 		},
 		{
 			"isCMake" : true,
@@ -782,13 +782,13 @@
 		},
 		{
 			"isGenerated" : true,
-			"path" : "/Users/nexeverpvtltd/StudioProjects/nexever_check_plugin/example/android/app/.cxx/Debug/335k4771/x86/CMakeFiles/3.22.1-g37088a8/CMakeCXXCompiler.cmake"
+			"path" : "/Users/nexeverpvtltd/StudioProjects/nexever_check_plugin_plus/example/android/app/.cxx/Debug/335k4771/x86/CMakeFiles/3.22.1-g37088a8/CMakeCXXCompiler.cmake"
 		}
 	],
 	"kind" : "cmakeFiles",
 	"paths" : 
 	{
-		"build" : "/Users/nexeverpvtltd/StudioProjects/nexever_check_plugin/example/android/app/.cxx/Debug/335k4771/x86",
+		"build" : "/Users/nexeverpvtltd/StudioProjects/nexever_check_plugin_plus/example/android/app/.cxx/Debug/335k4771/x86",
 		"source" : "/Users/nexeverpvtltd/fvm/versions/3.29.0/packages/flutter_tools/gradle/src/main/groovy"
 	},
 	"version" : 

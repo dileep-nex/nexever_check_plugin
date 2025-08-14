@@ -2,7 +2,7 @@ import Flutter
 import UIKit
 import XCTest
 
-@testable import nexever_check_plugin
+@testable import nexever_check_plugin_plus
 
 // This demonstrates a simple unit test of the Swift portion of this plugin's implementation.
 //
@@ -11,7 +11,7 @@ import XCTest
 class RunnerTests: XCTestCase {
 
   func testGetPlatformVersion() {
-    let plugin = NexeverCheckPlugin()
+    let plugin = NexeverCheckPluginPlus()
 
     let call = FlutterMethodCall(methodName: "getPlatformVersion", arguments: [])
 

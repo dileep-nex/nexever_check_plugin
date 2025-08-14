@@ -1,4 +1,4 @@
-package com.nexever.nexever_check_plugin
+package com.nexever.nexever_check_plugin_plus
 
 object ConstantCollections {
 

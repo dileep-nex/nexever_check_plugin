@@ -1,6 +1,6 @@
-# nexever_check_plugin_example
+# nexever_check_plugin_plus_example
 
-Demonstrates how to use the nexever_check_plugin plugin.
+Demonstrates how to use the nexever_check_plugin_plus plugin.
 
 ## Getting Started
 

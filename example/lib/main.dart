@@ -2,7 +2,7 @@ import 'dart:io';
 import 'dart:async';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
-import 'package:nexever_check_plugin/nexever_check_plugin.dart';
+import 'package:nexever_check_plugin_plus/nexever_check_plugin_plus.dart';
 
 void main() {
   runApp(const MyApp());
@@ -30,22 +30,22 @@ class _MyAppState extends State<MyApp> {
   Future<void> initPlatformState() async {
     try {
       try {
-        isUsbDebugging = await NexeverCheckPlugin.isUsbDebuggingEnabled;
+        isUsbDebugging = await NexeverCheckPluginPlus.isUsbDebuggingEnabled;
       } catch (e, s) {
         printLog(e.toString() + s.toString());
       }
       try {
-        isVpnConnected = await NexeverCheckPlugin.isVpnConnected;
+        isVpnConnected = await NexeverCheckPluginPlus.isVpnConnected;
       } catch (e, s) {
         printLog(e.toString() + s.toString());
       }
       try {
-        isDeviceRooted = await NexeverCheckPlugin.isDeviceRooted;
+        isDeviceRooted = await NexeverCheckPluginPlus.isDeviceRooted;
       } catch (e, s) {
         printLog(e.toString() + s.toString());
       }
       try {
-        isDebugger = await NexeverCheckPlugin.isDebuggerConnected;
+        isDebugger = await NexeverCheckPluginPlus.isDebuggerConnected;
       } catch (e, s) {
         printLog(e.toString() + s.toString());
       }
